@@ -1,0 +1,397 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+
+    background:linear-gradient(
+        -45deg,
+        #4f46e5,
+        #7c3aed,
+        #06b6d4,
+        #0f172a
+    );
+
+    background-size:400% 400%;
+    animation:gradientMove 12s ease infinite;
+}
+
+/* Animated Background */
+
+@keyframes gradientMove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+
+    width:380px;
+    max-width:100%;
+
+    padding:40px 30px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.35);
+
+    text-align:center;
+
+}
+
+/* ===========================
+   PROFILE IMAGE
+=========================== */
+
+.profile{
+
+    width:140px;
+    height:140px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:5px solid white;
+
+    margin-bottom:20px;
+
+    transition:.4s;
+
+    cursor:pointer;
+
+}
+
+.profile:hover{
+
+    transform:scale(1.08) rotate(3deg);
+
+    box-shadow:
+    0 0 30px rgba(255,255,255,.6);
+
+}
+
+/* ===========================
+   NAME
+=========================== */
+
+h1{
+
+    color:#fff;
+
+    font-size:30px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+/* ===========================
+   BIO
+=========================== */
+
+.bio{
+
+    color:#f1f5f9;
+
+    opacity:.9;
+
+    font-size:15px;
+
+    margin-bottom:30px;
+
+    line-height:1.7;
+
+}
+
+/* ===========================
+   LINKS
+=========================== */
+
+.links{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    padding:16px;
+
+    border-radius:50px;
+
+    background:white;
+
+    color:#222;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.35s;
+
+    font-size:17px;
+
+}
+
+.btn i{
+
+    font-size:22px;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+
+    background:#111827;
+
+    color:white;
+
+    box-shadow:
+    0 12px 30px rgba(0,0,0,.35);
+
+}
+
+/* Different Hover Colors */
+
+.links a:nth-child(1):hover{
+
+    background:#24292e;
+
+}
+
+.links a:nth-child(2):hover{
+
+    background:#0A66C2;
+
+}
+
+.links a:nth-child(3):hover{
+
+    background:#E1306C;
+
+}
+
+.links a:nth-child(4):hover{
+
+    background:#FF0000;
+
+}
+
+.links a:nth-child(5):hover{
+
+    background:#000;
+
+}
+
+.links a:nth-child(6):hover{
+
+    background:#059669;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:35px;
+
+}
+
+footer p{
+
+    color:white;
+
+    opacity:.8;
+
+    font-size:14px;
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:500px){
+
+.card{
+
+    padding:30px 20px;
+
+}
+
+.profile{
+
+    width:120px;
+    height:120px;
+
+}
+
+h1{
+
+    font-size:25px;
+
+}
+
+.bio{
+
+    font-size:14px;
+
+}
+
+.btn{
+
+    padding:14px;
+
+    font-size:15px;
+
+}
+
+.btn i{
+
+    font-size:20px;
+
+}
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media(max-width:360px){
+
+.card{
+
+    padding:25px 15px;
+
+}
+
+.profile{
+
+    width:100px;
+    height:100px;
+
+}
+
+h1{
+
+    font-size:22px;
+
+}
+
+.bio{
+
+    font-size:13px;
+
+}
+
+.btn{
+
+    font-size:14px;
+
+    padding:13px;
+
+}
+
+}
+
+/* ===========================
+   BUTTON CLICK EFFECT
+=========================== */
+
+.btn:active{
+
+    transform:scale(.96);
+
+}
+
+/* ===========================
+   SMOOTH SCROLL
+=========================== */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+/* ===========================
+   SELECTION COLOR
+=========================== */
+
+::selection{
+
+    background:white;
+    color:#111;
+
+}
